@@ -1,1 +1,7 @@
-Free pendulum equations:
+Free pendulum discrete time equations:
+thetha(k) = thetha(k-1) + dT*thetha_dot(k-1)
+tetha_dot = tetha_dot(k-1)*(1 - ((dT*B)/m)) - ((dT*g)/l)*sin(tetha(k-1))
+
+where,
+g = 9.81 m/s^2
+
