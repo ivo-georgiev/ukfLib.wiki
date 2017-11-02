@@ -2,7 +2,7 @@ Free pendulum discrete time equations:
 
 * thetha(k) = thetha(k-1) + dT*thetha_dot(k-1)
 
-* tetha_dot = tetha_dot(k-1) * (1 - ((dt * B)/m)) - (dt * g)/L)*sin(tetha(k-1)
+* tetha_dot(k) = tetha_dot(k-1) * (1 - (dt * B)/m) - (dt * g)/L)*sin(tetha(k-1)
 
 where,
 
