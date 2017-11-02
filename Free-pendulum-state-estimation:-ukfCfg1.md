@@ -16,4 +16,4 @@ m = 0.5 [kg]
 
 dt = 0.0001 [s]
 
-https://upload.wikimedia.org/wikipedia/commons/1/1d/Simple-Pendulum-Labeled-Diagram.png
+http://webassign.net/question_assets/ncsucalcphysmechl3/lab_7_1/images/figure8.png
