@@ -1,19 +1,19 @@
 Free pendulum discrete time equations:
 
-thetha(k) = thetha(k-1) + dT*thetha_dot(k-1)
+* thetha(k) = thetha(k-1) + dT*thetha_dot(k-1)
 
-tetha_dot = tetha_dot(k-1) * (1 - ((dT*B)/m)) - ((dt*g)/L)*sin(tetha(k-1))
+* tetha_dot = tetha_dot(k-1) * (1 - ((dt * B)/m)) - (dt * g)/L)*sin(tetha(k-1)
 
 where,
 
-g = 9.81 [m/s^2]
+* g = 9.81 [m/s^2]
 
-L = 0.61 [m]
+* L = 0.61 [m]
 
-B = 0.5 []
+* B = 0.5 []
 
-m = 0.5 [kg]
+* m = 0.5 [kg]
 
-dt = 0.0001 [s]
+* dt = 0.0001 [s]
 
 ![](http://webassign.net/question_assets/ncsucalcphysmechl3/lab_7_1/images/figure8.png)
