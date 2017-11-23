@@ -1,6 +1,6 @@
-[Configuration file: ukfCfg.c](https://github.com/ivo-georgiev/ukfLib/blob/master/ukfCfg.c)
-
-[reference : Optimal State Estimation:Kalman, H-infinity, and Nonlinear Approaches](http://academic.csuohio.edu/simond/estimation/)
+* [Configuration file: ukfCfg.c](https://github.com/ivo-georgiev/ukfLib/blob/master/ukfCfg.c)
+* [Reference matlab calculations script: ukf.m](https://github.com/ivo-georgiev/ukfLib/blob/master/ukf.m)
+* [Reference paper : (Simon, 2006) Optimal State Estimation:Kalman, H-infinity, and Nonlinear Approaches](http://academic.csuohio.edu/simond/estimation/ )
 * "Computer Exercise 13.21" from (Simon, 2006).      
     -  linear  prediction :\
 x(k) = [n(k) e(k) ndot(k) edot(k)]' =\
