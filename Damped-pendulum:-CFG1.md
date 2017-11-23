@@ -1,4 +1,4 @@
-[Source file CFG1](https://github.com/ivo-georgiev/ukfLib/blob/master/ukfCfg1.c) \
+[Configuration file](https://github.com/ivo-georgiev/ukfLib/blob/master/ukfCfg1.c) \
 
 Free pendulum discrete time equations:
 
