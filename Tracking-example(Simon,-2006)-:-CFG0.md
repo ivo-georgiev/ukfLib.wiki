@@ -1,4 +1,4 @@
-[Configuration file](https://github.com/ivo-georgiev/ukfLib/blob/master/ukfCfg.c)
+[Configuration file: ukfCfg.c](https://github.com/ivo-georgiev/ukfLib/blob/master/ukfCfg.c)
 
 [reference : Optimal State Estimation:Kalman, H-infinity, and Nonlinear Approaches](http://academic.csuohio.edu/simond/estimation/)
 * "Computer Exercise 13.21" from (Simon, 2006).      
