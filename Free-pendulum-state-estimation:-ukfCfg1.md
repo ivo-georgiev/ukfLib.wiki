@@ -1,3 +1,4 @@
+Source file: `https://github.com/ivo-georgiev/ukfLib/blob/master/ukfCfg1.c`
 Free pendulum discrete time equations:
 
 * thetha(k) = thetha(k-1) + dT*thetha_dot(k-1)
