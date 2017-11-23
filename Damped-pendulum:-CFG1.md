@@ -1,4 +1,5 @@
 [Configuration file: ukfCfg1.c](https://github.com/ivo-georgiev/ukfLib/blob/master/ukfCfg1.c) 
+[Simulink model: ukf_cfg1.slx](https://github.com/ivo-georgiev/ukfLib/blob/master/ukf_cfg1.slx)
 
 Free pendulum discrete time equations:
 
