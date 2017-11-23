@@ -8,4 +8,4 @@
 
 
 **Examples**
-* [CFG1(Damped pendulum) : ukfCfg1.c](https://github.com/ivo-georgiev/ukfLib/wiki/Damped-pendulum:-CFG1)
+* [Damped-pendulum: ukfCfg1.c](https://github.com/ivo-georgiev/ukfLib/wiki/Damped-pendulum:-CFG1)
