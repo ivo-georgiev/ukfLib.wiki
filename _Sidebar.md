@@ -4,7 +4,7 @@
 
 **Getting Started with UKF C library**
 
-*[UKF configuration](https://github.com/ivo-georgiev/ukfLib/wiki/Generic-UKF-C-library-explanation)
+* [UKF configuration](https://github.com/ivo-georgiev/ukfLib/wiki/Generic-UKF-C-library-explanation)
 
 
 **Examples**
