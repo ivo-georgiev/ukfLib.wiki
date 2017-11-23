@@ -8,5 +8,5 @@
 
 
 **Examples**
-* [Tracking-example:ukfCfg.c](https://github.com/ivo-georgiev/ukfLib/wiki/Tracking-example(Simon,-2006)-:-CFG0)
+* [Tracking-example: ukfCfg.c](https://github.com/ivo-georgiev/ukfLib/wiki/Tracking-example(Simon,-2006)-:-CFG0)
 * [Damped-pendulum: ukfCfg1.c](https://github.com/ivo-georgiev/ukfLib/wiki/Damped-pendulum:-CFG1)
