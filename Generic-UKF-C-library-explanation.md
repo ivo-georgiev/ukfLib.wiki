@@ -2,6 +2,7 @@
 * All UKF matrix(except not mandatory ones) with their initial values and sizes should be defined in **ukfCfgN.c**. Please note that sizes could be different for different filters/applications.
     - **`Sc_vector[1][3] = {{α,β,κ}}` :**\
       **MANDATORY : YES**\
+      **DYNAMIC: YES**\
       **Descrition** : Scaling parameters of UKF filter \
       α {10^-4 : 1} : Primary scaling parameter. Small values lead to closer selection of sigma points around current state\
       β : Secondary scaling parameter: information about the prior distribution. For Gaussian 
@@ -11,19 +12,23 @@ Uhlmann, 1997).
 
     - **`Wm_weight_vector[1][2*xL+1]`**  :\
       **MANDATORY : YES** \
-      **Descrition:**\
+      **DYNAMIC: NO**\
+      **Descrition:** Scaling vector initialized once at `ukf_init()`
 
     - **`Wc_weight_vector[1][2*xL+1]`:**\
       **MANDATORY : YES** \
-      **Descrition:** \
+      **DYNAMIC: NO**\
+      **Descrition:** \ Scaling vector initialized once at `ukf_init()`
 
     - **`x_system_states[xL][1]`:**\
       **MANDATORY : YES** \
+      **DYNAMIC: YES**\
       **Descrition:** \
 
     - **`x_system_states_ic[xL][1]`:**\
       **MANDATORY : YES** \
-      **Descrition:**\
+      **DYNAMIC: NO**\
+      **Descrition:**\ Initial condition of system states used once at `ukf_init()`
 
     - **`x_system_states_limits[xL][3] = {{min, max, eps},..}`:**\
       **MANDATORY : NO** \
@@ -31,87 +36,110 @@ Uhlmann, 1997).
 
     - **`x_system_states_limits_enable[xL][1]`**:\
       **MANDATORY : NO** \
+      **DYNAMIC: NO:**\
       **Descrition:** Used for On/Off of state limitation. General recommendation is to keep this control array to OFF, because state saturation could lead to distortion in observations if not selected properly.TBD\
 
     - **`x_system_states_correction[xL][1]`:**\
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Descrition:** Auxulary matrix used to keep state correction values for each step.\
 
     - **`u_system_input[xL][1]`:**\
       **MANDATORY : NO** \
+      **DYNAMIC: YES:** If exist should be set/refreshed before every `ukf_step()` call.\
       **Descrition:** Assume that size of inputs is equal of L. Put zeros in not used array elements if real input number is smaller than array size.This matrix is not required for all system description.\
 
     - **`u_prev_system_input[xL][1]`**:\
       **MANDATORY : NO**\
+      **DYNAMIC: YES:** If exist is refreshed automatically at the end of every `ukf_step()` call.\
       **Description:**  Used to store system input from previous iteration. This matrix become **MANDATORY** if **u_system_input** matrix is defined.\
 
     - **`X_sigma_points[L][2*xL+1]`:** \
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Description:**\
 
     - **`Y_sigma_points[yL][2*xL+1]`** : Y(k|k-1)\
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Description:** \
 
     - **`y_predicted_mean[yL][2*xL+1]`:** \
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Description:**\
 
     - **`y_meas[yL][1]`** : \
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Description:**\
 
     - **`Pyy_out_covariance[yL][yL]`** : \
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Description:**\
 
     - **`Pyy_out_covariance_copy[yL][yL]`** : \
       **MANDATORY : YES** \
-      **Description:**\
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
+      **Description:** Auxiliary matrix\
 
     - **`Ryy0_init_out_covariance[yL][yL]`** : \
       **MANDATORY : YES** \
+      **DYNAMIC: NO:** 
       **Description:**\
 
     - **`Pxy_cross_covariance[xL][yL]`** : \
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Description:**\
 
     - **`Pxx_error_covariance[xL][xL]`** : \
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Description:**\
 
     - **`Pxx0_init_error_covariance[xL][xL]`** : \
       **MANDATORY : YES** \
+      **DYNAMIC: NO:** \
       **Description:**\
 
     - **`Qxx_process_noise_cov[xL][xL]`** : \
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Description:**\
 
     - **`K_kalman_gain[xL][yL]`** : \
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Description:**\
 
     - **`I_identity_matrix[yL][yL]`** : \
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Description:**\
 
     - **`Pxx_covariance_correction[xL][xL]`** : \
       **MANDATORY : YES** \
+      **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
       **Description:**\
 
     - **`PredictFcn[xL] = {&Fx1,&Fx2,&Fx3,....&FxN};` where N==xL** : \
       **MANDATORY : YES** \
+      **DYNAMIC: NO:** 
       **Description:**\
 
     - **`ObservFcn[yL] = {&Hy1,&Hy2,.....,&HyM};` where M==yL** : \
       **MANDATORY : YES** \
+      **DYNAMIC: NO:** 
       **Description:**\
 \
 \
 .....TBC\
-Notation : **L** is number of system states
+Notation : \
+**`xL`** is number of system states\
+**`yL`** is number of measurements
+
 * The structure **tUkfMatrix UkfMatrixCfgN** should be filled properly (see typedef declaration in **ukfLib.h** ). 
 * There is some field inside **UkfMatrixCfgN** which are **not mandatory** and should be initialized with NULL pointers if not used:
    - x_system_states_limits - init with `{0,0,0,NULL}` if not used
