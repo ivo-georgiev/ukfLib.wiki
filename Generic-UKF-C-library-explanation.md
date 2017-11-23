@@ -18,7 +18,7 @@ Uhlmann, 1997).
     - **`Wc_weight_vector[1][2*xL+1]`:**\
       **MANDATORY : YES** \
       **DYNAMIC: NO**\
-      **Descrition:** \ Scaling vector initialized once at `ukf_init()`
+      **Descrition:**  Scaling vector initialized once at `ukf_init()`
 
     - **`x_system_states[xL][1]`:**\
       **MANDATORY : YES** \
@@ -28,7 +28,7 @@ Uhlmann, 1997).
     - **`x_system_states_ic[xL][1]`:**\
       **MANDATORY : YES** \
       **DYNAMIC: NO**\
-      **Descrition:**\ Initial condition of system states used once at `ukf_init()`
+      **Descrition:** Initial condition of system states used once at `ukf_init()`
 
     - **`x_system_states_limits[xL][3] = {{min, max, eps},..}`:**\
       **MANDATORY : NO** \
@@ -126,12 +126,12 @@ Uhlmann, 1997).
 
     - **`PredictFcn[xL] = {&Fx1,&Fx2,&Fx3,....&FxN};` where N==xL** : \
       **MANDATORY : YES** \
-      **DYNAMIC: NO:** \
+      **DYNAMIC: NO:** Initialized once at definition of `tUkfMatrix UkfMatrixCfgN ={..,&PredictFcn[0],..}` \
       **Description:** Arrays which points to prediction equation functions
 
     - **`ObservFcn[yL] = {&Hy1,&Hy2,.....,&HyM};` where M==yL** : \
       **MANDATORY : YES** \
-      **DYNAMIC: NO:** \
+      **DYNAMIC: NO:** Initialized once at definition of `tUkfMatrix UkfMatrixCfgN ={..,&ObservFcn[0],..}` \
       **Description:** Arrays which points to observation equation functions
 \
 \
