@@ -26,11 +26,11 @@ Uhlmann, 1997).
       **Descrition:**\
 
     - **x_system_states_limits**[L][3] = {{min, max, eps},..} :\
-      **MANDATORY : YES** \
+      **MANDATORY : NO** \
       **Descrition:** Defines physical limits for each state.\
 
     - **x_system_states_limits_enable**[L][1] :\
-      **MANDATORY : YES** \
+      **MANDATORY : NO** \
       **Descrition:** Used for On/Off of state limitation. General recommendation is to keep this control array to OFF, because state saturation could lead to distortion in observations if not selected properly.TBD\
 
     - **x_system_states_correction**[L][1] :\
