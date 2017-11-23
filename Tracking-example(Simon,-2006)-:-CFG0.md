@@ -1,7 +1,7 @@
-[reference : Optimal State Estimation:Kalman, H-infinity, and Nonlinear Approaches](http://academic.csuohio.edu/simond/estimation/)
-* "Computer Exercise 13.21" from (Simon, 2006).
+[Configuration file](https://github.com/ivo-georgiev/ukfLib/blob/master/ukfCfg.c)
 
-      
+[reference : Optimal State Estimation:Kalman, H-infinity, and Nonlinear Approaches](http://academic.csuohio.edu/simond/estimation/)
+* "Computer Exercise 13.21" from (Simon, 2006).      
     -  linear  prediction :\
 x(k) = [n(k) e(k) ndot(k) edot(k)]' = [1 0 T 0; 0 1 0 T; 0 0 1 0; 0 0 0 1;] * [n(k-1) e(k-1) ndot(k-1) edot(k-1)]' +w(k)
 
