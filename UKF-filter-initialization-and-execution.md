@@ -29,4 +29,6 @@ If ukfCfgN.c and ukfCfgN.h files are ready initialization and execution is as fo
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**`ukf_step(&ukfIO);`** \
 &nbsp;&nbsp;&nbsp;&nbsp;`}` \
 `}` \
-`}`
+`}` \
+
+[Real usage example: test2.c](https://github.com/ivo-georgiev/ukfLib/blob/master/test2.c)
