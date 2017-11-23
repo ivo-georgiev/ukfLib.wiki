@@ -1,1 +1,0 @@
-[UKF-configuration-tips-and-explanation](https://github.com/ivo-georgiev/ukfLib/wiki/UKF-configuration-tips-and-explanation)
