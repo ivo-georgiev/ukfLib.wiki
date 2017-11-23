@@ -107,7 +107,7 @@ Uhlmann, 1997).
     - **`Qxx_process_noise_cov[xL][xL]`** : \
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:**
+      **Description:**  Qxx matrix corresponds to the uncertainty in state equations(modeling errors, uncertainties, process noise and etc). If we are very confident in state equations, we could set Qxx close to zero. 
 
     - **`K_kalman_gain[xL][yL]`** : \
       **MANDATORY : YES** \
