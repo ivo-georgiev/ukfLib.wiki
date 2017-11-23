@@ -102,7 +102,7 @@ Uhlmann, 1997).
     - **`Pxx0_init_error_covariance[xL][xL]`** : \
       **MANDATORY : YES** \
       **DYNAMIC: NO:** \
-      **Description:**
+      **Description:** Usually Pxx0 matrix is diagonal, with the diag elements corresponding to the expected variance.  If initial belief for the states is not very close, the Pxx0 value should be large. if initial belief for the states is confident, then we can assume a smaller Pxx0 value. 
 
     - **`Qxx_process_noise_cov[xL][xL]`** : \
       **MANDATORY : YES** \
