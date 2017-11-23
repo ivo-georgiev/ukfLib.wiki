@@ -1,8 +1,13 @@
 **UKF Matrix**
 * All UKF matrix(except not mandatory ones) with their initial values and sizes should be defined in **ukfCfgN.c**. Please note that sizes could be different for different filters/applications.
-    - **Sc_vector**[1][3] = {{alpha,betha,kappa}} :\
+    - **Sc_vector[1][3] = {{α,β,κ}} :**\
       **MANDATORY : YES**\
-      **Descrition** : Scaling parameters of UKF filter\
+      **Descrition** : Scaling parameters of UKF filter \
+      α {10^-4 : 1} : Primary scaling parameter. Small values lead to closer selection of sigma points around current state\
+      β : Secondary scaling parameter: information about the prior distribution. For Gaussian 
+distributions, β =  2  is  optimal)\
+      κ: Tertiary scaling parameter. Usually set to zero see  (Julier  and 
+Uhlmann, 1997).
 
     - **Wm_weight_vector**[1][2*L+1]  :\
       **MANDATORY : YES** \
