@@ -63,7 +63,8 @@ Uhlmann, 1997).
     - **`Y_sigma_points[yL][2*xL+1]`** : Y(k|k-1)\
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:** Sigma points propagated through prediction equations.
+      **Description:** Sigma points propagated through prediction equations. \
+![](https://www.researchgate.net/profile/Francesco_Conte3/publication/302962681/figure/fig4/AS:360868165505031@1463049083973/Figure-32-The-principle-of-unscented-transform.ppm)
 
     - **`y_predicted_mean[yL][2*xL+1]`:** \
       **MANDATORY : YES** \
