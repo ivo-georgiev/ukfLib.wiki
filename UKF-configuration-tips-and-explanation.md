@@ -13,17 +13,17 @@ Uhlmann, 1997).
     - **`Wm_weight_vector[1][2*xL+1]`**  :\
       **MANDATORY : YES** \
       **DYNAMIC: NO**\
-      **Descrition:** Scaling vector initialized once at `ukf_init()`
+      **Descrition:** Weighting vector initialized once at `ukf_init()`
 
     - **`Wc_weight_vector[1][2*xL+1]`:**\
       **MANDATORY : YES** \
       **DYNAMIC: NO**\
-      **Descrition:**  Scaling vector initialized once at `ukf_init()`
+      **Descrition:**  Weighting vector initialized once at `ukf_init()`
 
     - **`x_system_states[xL][1]`:**\
       **MANDATORY : YES** \
-      **DYNAMIC: YES**\
-      **Descrition:** \
+      **DYNAMIC: YES** Updated at every `ukf_step()` call. \
+      **Descrition:** System states vector. \
 
     - **`x_system_states_ic[xL][1]`:**\
       **MANDATORY : YES** \
@@ -57,42 +57,42 @@ Uhlmann, 1997).
     - **`X_sigma_points[L][2*xL+1]`:** \
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:**
+      **Description:** Sigma points generated arround latest/mean system states.
 
     - **`Y_sigma_points[yL][2*xL+1]`** : Y(k|k-1)\
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:**
+      **Description:** Sigma points propagated through prediction equations.
 
     - **`y_predicted_mean[yL][2*xL+1]`:** \
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:**
+      **Description:** Mean of predicted measurements.
 
     - **`y_meas[yL][1]`** : \
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:**
+      **Description:** Real measurements used in measurements update step of UKF filter. Actually this is input for UKF.
 
     - **`Pyy_out_covariance[yL][yL]`** : \
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:**
+      **Description:** Output covariance matrix.
 
     - **`Pyy_out_covariance_copy[yL][yL]`** : \
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:** Auxiliary matrix
+      **Description:** Auxiliary matrix, which keep copy of output covariance matrix.
 
     - **`Ryy0_init_out_covariance[yL][yL]`** : \
       **MANDATORY : YES** \
       **DYNAMIC: NO:** \
-      **Description:**
+      **Description:** Initial output covariance matrix.
 
     - **`Pxy_cross_covariance[xL][yL]`** : \
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:**
+      **Description:** Cross covariance matrix between states and output.
 
     - **`Pxx_error_covariance[xL][xL]`** : \
       **MANDATORY : YES** \
@@ -112,17 +112,17 @@ Uhlmann, 1997).
     - **`K_kalman_gain[xL][yL]`** : \
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:** 
+      **Description:** Kalman gain matrix.
 
     - **`I_identity_matrix[yL][yL]`** : \
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:** 
+      **Description:** Auxiliary identity_matrix
 
     - **`Pxx_covariance_correction[xL][xL]`** : \
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:** 
+      **Description:** Correction of state/error covariance matrix for current iteration.
 
     - **`PredictFcn[xL] = {&Fx1,&Fx2,&Fx3,....&FxN};` where N==xL** : \
       **MANDATORY : YES** \
