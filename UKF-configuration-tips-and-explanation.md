@@ -57,7 +57,8 @@ Uhlmann, 1997).
     - **`X_sigma_points[L][2*xL+1]`:** \
       **MANDATORY : YES** \
       **DYNAMIC: YES:** Updated at every `ukf_step()` call.\
-      **Description:** Sigma points generated arround latest/mean system states.
+      **Description:** Sigma points generated arround latest/mean system states. \
+![Sigma points example](https://ars.els-cdn.com/content/image/1-s2.0-S0959152407001850-gr9.jpg)
 
     - **`Y_sigma_points[yL][2*xL+1]`** : Y(k|k-1)\
       **MANDATORY : YES** \
