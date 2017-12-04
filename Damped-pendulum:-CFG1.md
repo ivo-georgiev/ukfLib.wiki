@@ -3,7 +3,7 @@
 
 Free pendulum discrete time equations:\
 [(free Latex editor1: convert all math equations)](http://www.sciweavers.org/free-online-latex-equation-editor) \
-OR,
+OR,\
 [(free Latex editor2: convert all math equations)](http://www.codecogs.com/latex/eqneditor.php)\
 * thetha(k) = thetha(k-1) + dT*thetha_dot(k-1)
 
