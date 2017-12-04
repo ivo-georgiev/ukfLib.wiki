@@ -2,7 +2,9 @@
 * [Simulink model: ukf_cfg1.slx](https://github.com/ivo-georgiev/ukfLib/blob/master/ukf_cfg1.slx)
 
 Free pendulum discrete time equations:
-[(free Latex editor: to be used for all equations)](http://www.sciweavers.org/free-online-latex-equation-editor) 
+[(free Latex editor1: convert all math equations)](http://www.sciweavers.org/free-online-latex-equation-editor) 
+OR,
+[(free Latex editor2: convert all math equations)](http://www.codecogs.com/latex/eqneditor.php)
 * thetha(k) = thetha(k-1) + dT*thetha_dot(k-1)
 
 * tetha_dot(k) = tetha_dot(k-1) * (1 - (dt * B)/m) - (dt * g)/L) * sin(tetha(k-1))\
