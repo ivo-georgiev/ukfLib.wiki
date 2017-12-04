@@ -20,3 +20,4 @@ where,
 * dt = 0.0001 [s]
 
 ![](http://webassign.net/question_assets/ncsucalcphysmechl3/lab_7_1/images/figure8.png)
+![pendulum scope](http://gdurl.com/9xzl)
