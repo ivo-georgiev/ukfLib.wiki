@@ -1,7 +1,6 @@
 Preconditions: cmake v3.3 or higher required
 1. Clone repository files: `$ git clone https://github.com/ivo-georgiev/ukfLib`
-2. Open terminal where files are located
+2. Open terminal where files are located(ukfLib folder with sources)
 3. Build files: `$ make` 
-4. Enter into the build folder: `$ cd build`
-5. Find and run executable file "kalman": `$ ./kalman`
-6. Look into console for results from calculations.
+4. Find and run executable file "kalman": `$ ./build/kalman`
+5. Look into console for results from calculations.
