@@ -151,5 +151,7 @@ Notation : \
    - u_prev_system_input - init with `{0,0,0,NULL}` if not used
 
 **UKF functions**
-* Prediction functions : typedef void (* tPredictFcn)
-* Observation functions: typedef void (* tObservFcn)
+* Prediction functions : typedef void (* tPredictFcn):\
+For each state, state prediction functions is required(Fx1......FxN). Each element of the array PredictFcn[xL], should point to the n-th prediction functions.
+* Observation functions: typedef void (* tObservFcn):\
+For each measurement, observation functions is required(Hy1...HyM). Each element of the array ObservFcn[yL], should point to the m-th observation functions.
