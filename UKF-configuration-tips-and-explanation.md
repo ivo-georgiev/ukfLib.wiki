@@ -152,6 +152,6 @@ Notation : \
 
 **UKF functions**
 * Prediction functions : `typedef void (* tPredictFcn)`:\
-For each state, state prediction functions is required(Fx1......FxN). Each element of the array PredictFcn[xL], should point to the n-th prediction functions.
+For each state, state prediction function is required(Fx1......FxN). Each element of the array PredictFcn[xL], should point to the n-th prediction functions.
 * Observation functions: `typedef void (* tObservFcn)`:\
-For each measurement, observation functions is required(Hy1...HyM). Each element of the array ObservFcn[yL], should point to the m-th observation functions.
+For each measurement, observation function is required(Hy1...HyM). Each element of the array ObservFcn[yL], should point to the m-th observation functions.
