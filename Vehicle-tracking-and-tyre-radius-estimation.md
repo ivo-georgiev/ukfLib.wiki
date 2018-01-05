@@ -1,4 +1,4 @@
-**Vehicle tracking and tyre radius estimation with joint UKF(In progress, coming soon)**
+**Vehicle tracking and tyre radius estimation with joint UKF(In progress example is still not ready)**
 1. state space equations:\
 \
 ![](http://gdurl.com/Uu4Oj) ,\
