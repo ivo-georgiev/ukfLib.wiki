@@ -5,6 +5,7 @@
 **Getting Started with UKF C library**
 * [UKF: build and run examples](https://github.com/ivo-georgiev/ukfLib/wiki/UKF:-build-and-run-available-UKF-test-examples-(under-linux))
 * [UKF: configuration tips](https://github.com/ivo-georgiev/ukfLib/wiki/UKF-configuration-tips-and-explanation)
+* [UKF: configuration GUI](https://github.com/ivo-georgiev/ukfLib/wiki/UKF-GUI-Tool)
 * [UKF: init and run in C programs](https://github.com/ivo-georgiev/ukfLib/wiki/UKF-filter-initialization-and-execution)
 * [UKF: init and run as s-function](https://github.com/ivo-georgiev/ukfLib/wiki/UKF:-Init-and-run-as-s-function)
 
