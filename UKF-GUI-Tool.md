@@ -5,4 +5,4 @@
 3. The tool currently not support inputs in equations u(n). Such options will coming soon. 
 4. For special math function in state and measurements equations consider to use their C syntax. Equations should be written as cell array of strings. 
 5. Press "Reset" button to row back default configuration corresponding to pendulum model
-5. Press "Generate" button to generate ukfCfgN.c and ukfCfgN.h(header is still not generated but is quite easy to be written)
+5. Press "Generate" button to generate ukfCfgN.c and ukfCfgN.h
