@@ -1,5 +1,5 @@
-* [Configuration file: ukfCfg1.c](https://github.com/ivo-georgiev/ukfLib/blob/master/ukfCfg1c) 
-* [Simulink model: ukf_cfg1.slx](https://github.com/ivo-georgiev/ukfLib/blob/master/ukf_cfg1.slx)
+* [Configuration file: ukfCfg1.c](https://github.com/ivo-georgiev/ukfLib/blob/master/cfg/ukfCfg1.c) 
+* [Simulink model: ukf_cfg1.slx](https://github.com/ivo-georgiev/ukfLib/blob/master/models/ukf_cfg1.slx)
 
 Free pendulum discrete time equations:\
 [(free Latex editor1: convert all math equations)](http://www.sciweavers.org/free-online-latex-equation-editor) \
