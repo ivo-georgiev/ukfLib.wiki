@@ -1,6 +1,6 @@
-* [Configuration file: ukfCfg.c](https://github.com/ivo-georgiev/ukfLib/blob/master/ukfCfg.c)
-* [Simulink model: ukf_cfg0.slx](https://github.com/ivo-georgiev/ukfLib/blob/master/ukf_cfg0.slx)
-* [Reference matlab calculations script: ukf.m](https://github.com/ivo-georgiev/ukfLib/blob/master/ukf.m)
+* [Configuration file: ukfCfg.c](https://github.com/ivo-georgiev/ukfLib/blob/master/cfg/ukfCfg.c)
+* [Simulink model: ukf_cfg0.slx](https://github.com/ivo-georgiev/ukfLib/blob/master/models/ukf_cfg0.slx)
+* [Reference matlab calculations script: ukf.m](https://github.com/ivo-georgiev/ukfLib/blob/master/models/ukf.m)
 * [Reference paper : (Simon, 2006) Optimal State Estimation:Kalman, H-infinity, and Nonlinear Approaches](http://academic.csuohio.edu/simond/estimation/ )
 * "Computer Exercise 13.21" from (Simon, 2006).      
     -  linear  prediction :\
